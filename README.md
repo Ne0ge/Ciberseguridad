@@ -31,9 +31,73 @@ Desarrollar experiencia práctica y construir un portafolio profesional en ciber
 
 - [x] Crear repositorio
 - [x] Primer laboratorio Windows
-- [ ] Laboratorio Linux
-- [ ] DNS y Traceroute
+- [x] Laboratorio Linux
+- [x] DNS y Traceroute
 - [ ] WMware Lab
 - [ ] Abálisis de tráfico con Wireshark
 
+## Proyectos
+
+
+
+### 01 - Windows Recon Básico
+
+
+
+Identificación de usuarios, procesos, servicios y configuración de red utilizando herramientas nativas de Windows.
+
+
+
+### 02 - DNS y Conectividad
+
+
+
+Análisis de resolución DNS, conectividad y rutas de red.
+
+
+
+### 03 - Enumeración de Windows
+
+
+
+Obtención de información del sistema, usuarios y configuración básica de seguridad.
+
+
+
+### 04 - Drivers de Windows
+
+
+
+Identificación y análisis de controladores cargados por el sistema operativo.
+
+
+
+### 05 - Tareas Programadas de Windows
+
+
+
+Análisis de tareas programadas y automatización del sistema operativo.
+
+
+
+### 07 - CentOS Stream 9 Reconocimiento Básico
+
+
+
+Reconocimiento inicial de un sistema Linux CentOS Stream 9 mediante comandos de administración y análisis del sistema.
+
+
+
+#### Temas abordados
+
+
+
+Usuarios en Linux
+Hostname
+Kernel Linux
+CentOS Stream 9
+Interfaces de red
+Almacenamiento
+Memoria RAM
+Usuarios del sistema
 
