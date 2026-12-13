@@ -42,7 +42,7 @@ uname -a
 Hallazgos
 Kernel Linux versión 5.14
 Arquitectura x86_64
-Sistema GNU/Linux
+Sistema Linux
 Análisis
 El kernel es el núcleo del sistema operativo y administra la comunicación entre software y hardware.
 
